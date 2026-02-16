@@ -1,0 +1,44 @@
+/* ========== ESTILOS GENERALES ========== */
+body {
+    background: #F2F2F2;
+    font-size: 16px;
+    font-family: 'Open Sans', sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ========== BARRA LATERAL ========== */
+.barra-lateral {
+    background: #262A34;
+    color: white;
+    min-width: 300px;
+    padding: 0;
+}
+
+.logo h2 {
+    text-align: center;
+    font-weight: 700;
+}
+
+.menu {
+    padding: 20px 0;
+}
+
+.menu a {
+    display: block;
+    padding: 15px 30px;
+    color: white;
+    width: 100%;
+    transition: all 0.3s;
+}
+
+.menu a:hover {
+    background: #1a1d24;
+}
+
+.menu svg {
+    margin-right: 10px;
+    vertical-align: middle;
+}
